@@ -41,7 +41,7 @@ namespace Services.Factories
             presenter.Initialize();
             _purchasePresenters.Add(presenter);
             _purchaseIndex++;
-            return presenter;
+            return presenter;    
         }
 
         private PurchaseModel CreateModel()
