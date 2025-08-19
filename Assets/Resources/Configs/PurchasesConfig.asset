@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 16b4413226a4402695e8015db714df9f, type: 3}
+  m_Name: PurchasesConfig
+  m_EditorClassIdentifier: 
+  purchases:
+  - Price: 0
+    View: {fileID: 5227560261107205061, guid: f842f3fa2712b054086d6d1ebdf57e09, type: 3}
+    Name: Default Star
+  - Price: 500
+    View: {fileID: -7540261797927011214, guid: f0ce68c32a03c244dab3f72e60ba0375, type: 3}
+    Name: Blue star
+  - Price: 1000
+    View: {fileID: -5177993671170298521, guid: fada843053bace247ad4037060e5e0a5, type: 3}
+    Name: Red star
+  - Price: 2000
+    View: {fileID: -8230639240449560157, guid: c0289c2803584ba45aa4640c147d71f1, type: 3}
+    Name: Gold star

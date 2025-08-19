@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc829689777640bd8d5a3b062d7e8d07, type: 3}
+  m_Name: PurchaseViewConfig
+  m_EditorClassIdentifier: 
+  purchaseViewConfig:
+    TextEnableColor: {r: 0.6, g: 0.27450982, b: 0.050980393, a: 1}
+    TextDisabledColor: {r: 0.53333336, g: 0.49411765, b: 0.4627451, a: 1}
+    ButtonEnable: {fileID: 2530564911472380330, guid: a9c440bc9023a424aa8256769da8b222, type: 3}
+    ButtonDisable: {fileID: -3829414243423736583, guid: 9f699c8d6934c544b9a092dcd6f11c75, type: 3}
